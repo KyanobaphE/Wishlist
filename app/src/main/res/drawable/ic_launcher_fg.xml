@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal MD3 wishlist bookmark + 4-point sparkle inside safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39,30h30c2.76,0 5,2.24 5,5v41.2c0,1.65 -1.87,2.6 -3.2,1.62L54,65.4L37.2,77.82c-1.33,0.98 -3.2,0.03 -3.2,-1.62V35c0,-2.76 2.24,-5 5,-5z" />
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M54,39.5c0.9,5.4 3.1,7.6 8.5,8.5c-5.4,0.9 -7.6,3.1 -8.5,8.5c-0.9,-5.4 -3.1,-7.6 -8.5,-8.5c5.4,-0.9 7.6,-3.1 8.5,-8.5z" />
+</vector>
