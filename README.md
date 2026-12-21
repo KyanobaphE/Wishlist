@@ -2,6 +2,8 @@
 
 **44.75 KB** · 零依赖 · 零权限 · 原生 Material Design 3 愿望清单
 
+![Wishlist Preview](docs/preview.png)
+
 - 支持动态取色（Android 12+）、深浅色自动切换、Edge-to-Edge 沉浸布局
 - 底部 `+ 添加愿望`，自定义商品名与价格（点击卡片编辑，左滑删除可撤销）
 - 点击顶部卡片可在「待购总额」与「已购总额」间切换
